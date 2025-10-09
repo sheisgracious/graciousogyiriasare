@@ -2,8 +2,8 @@
 
 A little about me:
 - Computer Science major at Boston University, minoring in Hospitality Administration   
-- QA Automation Intern @ Apple 
-AI/ML Fellow @ Break Through Tech MIT
+- Bits Lead @ BU Girls Who Code
+- AI/ML Fellow @ Break Through Tech MIT
 - Interested in improving system quality, experience innovation, and inclusive technology
 Honarary mention: I have a passion for music!
 
