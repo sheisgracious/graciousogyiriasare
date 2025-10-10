@@ -15,8 +15,8 @@ I’ve worked on creating automated testing infrastructure including frameworks 
 
 ## Favorite Project: **My Personal Website** 
 Built a full-stack website to showcase my skills, inspired by music streaming platforms.
-**Tools:** Python, HTML/CSS, JavaScript, Spotify API  
-**Repo Link:** [See it on GitHub](https://github.com/sheisgracious/Personal-Website) 
+**Tools:** Python, HTML/CSS, JavaScript, Spotify API
+**Repo Link:** [See it on GitHub](https://github.com/sheisgracious/Personal-Website)
 **Website Link:** [graciousogyiriasare.com](https://graciousogyiriasare.com) 
 
 ---
