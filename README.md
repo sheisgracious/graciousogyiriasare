@@ -15,25 +15,25 @@ I’ve worked on creating automated testing infrastructure including frameworks 
 
 ## Favorite Project: **My Personal Website** 
 Built a full-stack website to showcase my skills, inspired by music streaming platforms.
-**Tools:** Python, HTML/CSS, JavaScript, Spotify API
-**Repo Link:** [See it on GitHub](https://github.com/sheisgracious/Personal-Website)
-**Website Link:** [graciousogyiriasare.com](https://graciousogyiriasare.com) 
+- **Tools:** Python, HTML/CSS, JavaScript, Spotify API
+- **Repo Link:** [See it on GitHub](https://github.com/sheisgracious/Personal-Website)
+- **Website Link:** [graciousogyiriasare.com](https://graciousogyiriasare.com) 
 
 ---
 
 ## Tech Stack
 
-**Languages & Scripting:** Python, JavaScript, Swift, HTML/CSS 
-**Tools:** Git, GitHub, Flask, Figma
-**Frameworks & Testing:** XCTest, REST APIs  
-**DevOps:** GitHub Actions, CLI tools  
+- **Languages & Scripting:** Python, JavaScript, Swift, HTML/CSS 
+- **Tools:** Git, GitHub, Flask, Figma
+- **Frameworks & Testing:** XCTest, REST APIs  
+- **DevOps:** GitHub Actions, CLI tools  
 
 ---
 
 ## Fun Facts 
 
 - ✈️ Big on travel- in the process of visiting each state!
-- 🎶 Always coding to Afrobeat
+- 🎶 Always coding to Afrobeats
 
 ---
 
